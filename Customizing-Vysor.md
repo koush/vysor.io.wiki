@@ -63,7 +63,7 @@ This entry maps a JavaScript [KeyboardEvent.key or KeyboardEvent.keycode](https:
 
 The syntax for an entry is as follows:
 ```
-[Keycode Number | Key String]: KeyEvent String | Key Event Object
+[Keycode Number|Key String]: [KeyEvent String|Key Event Object]
 ```
 
 A Key Event Object is:
