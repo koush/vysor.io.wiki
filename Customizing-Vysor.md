@@ -56,3 +56,7 @@ Here are the defaults for customizing Vysor:
   }
 }
 ```
+
+# keydown entry
+
+This entry maps a JavaScript [KeyboardEvent.key or KeyboardEvent.keycode](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent)to an [Android KeyEvent Keycode value](https://developer.android.com/reference/android/view/KeyEvent.html).
