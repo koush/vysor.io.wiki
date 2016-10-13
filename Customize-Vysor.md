@@ -1,7 +1,7 @@
 Customizing Vysor allows you to change how key events are mapped from your desktop PC to your Android device. You can also modify the navigation bar along the bottom bar of your Vysor screen to add or remove buttons.
 
 # Defaults
-Here are the defaults for customizing Vysor:
+Here are the default settings that Vysor uses:
 
 ```json
 {
