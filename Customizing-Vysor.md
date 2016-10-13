@@ -79,7 +79,7 @@ Here, an "ArrowDown" in JavaScript is mapped to a "KEYCODE_DOWN" in Android:
 "ArrowDown": "KEYCODE_DOWN",
 ```
 
-The "shift" modifier can also be sent to the key event. Instead of mapping to a string, map to an object as such:
+The "shift" modifier can also be sent to the key event. Instead of mapping to a string, map to an object as such. For example, to move between controls on Android, map the Tab Key, with the shift modifier, to KEYCODE_TAB:
 ```json
 "Tab": {
   "keyevent": "KEYCODE_TAB",
