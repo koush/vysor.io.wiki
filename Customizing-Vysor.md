@@ -61,7 +61,28 @@ Here are the defaults for customizing Vysor:
 
 This entry maps a JavaScript [KeyboardEvent.key or KeyboardEvent.keycode](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/keyCode) to an [Android KeyEvent Keycode value](https://developer.android.com/reference/android/view/KeyEvent.html).
 
+The syntax for an entry is as follows:
+```json
+[Keycode Number | Key String]: KeyEvent String | Key Event Object
+```
+
+A Key Event Object is:
+```json
+{
+[keycode|keyevent]:[number|string],
+shiftKey:[true|false|undefined]
+}
+```
+
 Here, an "ArrowDown" in JavaScript is mapped to a "KEYCODE_DOWN" in Android:
 ```json
-    "ArrowDown": "KEYCODE_DOWN",
+"ArrowDown": "KEYCODE_DOWN",
+```
+
+The "shift" modifier can also be sent to the key event. Instead of mapping to a string, map to an object as such:
+```json
+"Tab": {
+  "keyevent": "KEYCODE_TAB",
+  "shiftKey": true
+}
 ```
