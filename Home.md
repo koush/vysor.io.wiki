@@ -7,7 +7,7 @@ https://github.com/koush/vysor.io/wiki/Video-Quality-Guide
 https://github.com/koush/vysor.io/wiki/Using-Vysor-Wirelessly
 
 ### Copy and Paste
-https://plus.google.com/110558071969009568835/posts/aD3jYzdhoTw
+https://github.com/koush/vysor.io/wiki/Copy-and-Paste
 
 ### Customize your Window
 https://plus.google.com/110558071969009568835/posts/22ak2RCyQfZ
