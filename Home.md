@@ -1,7 +1,7 @@
 # Vysor Manual
 
 ### Video Quality Guide
-https://plus.google.com/110558071969009568835/posts/U1hAJ5gKo2u
+https://github.com/koush/vysor.io/wiki/Video-Quality-Guide
 
 ### Using Vysor Wirelessly
 https://github.com/koush/vysor.io/wiki/Using-Vysor-Wirelessly
