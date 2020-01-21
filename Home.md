@@ -13,7 +13,7 @@ https://github.com/koush/vysor.io/wiki/Copy-and-Paste
 https://github.com/koush/vysor.io/wiki/Customize-the-Vysor-Window
 
 ### Drag and Drop Files
-https://plus.google.com/110558071969009568835/posts/RW1CW2ADbbc
+https://github.com/koush/vysor.io/wiki/Drag-and-Drop-Files
 
 ### Record Screen
 https://plus.google.com/110558071969009568835/posts/1EvTAEaEpfG
