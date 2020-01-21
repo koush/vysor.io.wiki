@@ -5,4 +5,5 @@
 1. You may disconnect the cable once the window opens
 
 Video:
+
 https://www.youtube.com/watch?v=GdB2XucXSJY&feature=emb_title
