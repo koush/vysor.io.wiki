@@ -16,7 +16,7 @@ https://github.com/koush/vysor.io/wiki/Customize-the-Vysor-Window
 https://github.com/koush/vysor.io/wiki/Drag-and-Drop-Files
 
 ### Record Screen
-https://plus.google.com/110558071969009568835/posts/1EvTAEaEpfG
+https://github.com/koush/vysor.io/wiki/Screen-Recording
 
 ### Customizing Vysor - Key Bindings and Navigation Bar
 https://github.com/koush/vysor.io/issues/211
