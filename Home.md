@@ -22,4 +22,4 @@ https://github.com/koush/vysor.io/wiki/Screen-Recording
 https://github.com/koush/vysor.io/issues/211
 
 ### Vysor and video broadcasting (Open Broadcast Studio)
-https://plus.google.com/110558071969009568835/posts/hbpfhg9CFmU
+https://github.com/koush/vysor.io/wiki/Vysor-and-Video-Broadcasting-(Open-Broadcast-Studio)
