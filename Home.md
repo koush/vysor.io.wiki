@@ -9,8 +9,8 @@ https://github.com/koush/vysor.io/wiki/Using-Vysor-Wirelessly
 ### Copy and Paste
 https://github.com/koush/vysor.io/wiki/Copy-and-Paste
 
-### Customize your Window
-https://plus.google.com/110558071969009568835/posts/22ak2RCyQfZ
+### Customize Vysor's Window
+https://github.com/koush/vysor.io/wiki/Customize-the-Vysor-Window
 
 ### Drag and Drop Files
 https://plus.google.com/110558071969009568835/posts/RW1CW2ADbbc
