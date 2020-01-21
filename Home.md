@@ -4,7 +4,7 @@
 https://plus.google.com/110558071969009568835/posts/U1hAJ5gKo2u
 
 ### Using Vysor Wirelessly
-https://plus.google.com/110558071969009568835/posts/iwcsV1yvXDg
+https://github.com/koush/vysor.io/wiki/Using-Vysor-Wirelessly
 
 ### Copy and Paste
 https://plus.google.com/110558071969009568835/posts/aD3jYzdhoTw
