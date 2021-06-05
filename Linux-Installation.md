@@ -1,6 +1,6 @@
 Installation instructions: https://github.com/koush/vysor.io/issues/242
 
-iOS support requires building usbmuxd from source. To do that, you'll need to build the following projects in order:
+iOS support requires building [usbmuxd](https://github.com/libimobiledevice/usbmuxd) from source. To do that, you'll need to build the following projects in order:
 
 1. libplist
 1. libusbmuxd
