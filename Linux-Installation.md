@@ -10,11 +10,13 @@ iOS support requires building [usbmuxd](https://github.com/libimobiledevice/usbm
 Here's a script to check them all out:
 
 ```
-PROJECTS="libplist libusbmuxd libimobiledevice usbmuxd"
+PROJECTS="libplist libusbmuxd libimobiledevice"
 for project in $PROJECTS
 do
     git clone https://github.com/libimobiledevice/$project.git
 done
+# forked usbmuxd
+git clone https://github.com/koush/usbmuxd.git
 ```
 
 Go into each project directory, then run:
