@@ -8,8 +8,6 @@ Here's a script to check them all out.
 
 ```
 PROJECTS="libplist libusbmuxd libimobiledevice usbmuxd"
-mkdir -p out
-OUT=$PWD/out
 for project in $PROJECTS
 do
     git clone https://github.com/libimobiledevice/$project.git
