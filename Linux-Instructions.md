@@ -7,7 +7,7 @@ iOS support requires building usbmuxd from source. To do that, you'll need to bu
 1. libimobiledevice
 1. usbmuxd
 
-Here's a script to check them all out.
+Here's a script to check them all out:
 
 ```
 PROJECTS="libplist libusbmuxd libimobiledevice usbmuxd"
@@ -17,3 +17,9 @@ do
 done
 ```
 
+Go into each project directory, then run:
+
+```
+./autogen.sh && make -j8
+sudo make install
+```
