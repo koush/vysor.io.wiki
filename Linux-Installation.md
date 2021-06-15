@@ -38,7 +38,11 @@ sudo apt install v4l2loopback-dkms v4l-utils ffmpeg
 sudo modprobe v4l2loopback devices=2 exclusive_caps=1
 # this may error out with:
 # $ modprobe: ERROR: could not insert 'v4l2loopback': Bad address
+```
 
+If the v4l2loopback installation fails, you may need to install from source:
+
+```bash
 # if it does error out, uninstall it and reinstall from source:
 sudo apt remove v4l2loopback-dkms
 git clone https://github.com/umlaeute/v4l2loopback.git
