@@ -40,7 +40,7 @@ sudo modprobe v4l2loopback devices=2 exclusive_caps=1
 # $ modprobe: ERROR: could not insert 'v4l2loopback': Bad address
 ```
 
-If the v4l2loopback installation fails, you may need to install from source:
+If the v4l2loopback installation fails, you may need to uninstall and reinstall from source:
 
 ```bash
 # if it does error out, uninstall it and reinstall from source:
