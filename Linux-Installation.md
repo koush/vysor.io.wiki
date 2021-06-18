@@ -12,6 +12,8 @@ iOS support requires building [usbmuxd](https://github.com/libimobiledevice/usbm
 Here's a script to check them all out:
 
 ```
+sudo apt-get install libtoolize autogen cython libssl-dev libusb-1.0.0-dev
+
 PROJECTS="libplist libusbmuxd libimobiledevice"
 for project in $PROJECTS
 do
