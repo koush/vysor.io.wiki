@@ -54,3 +54,5 @@ sudo make install
 # try again
 sudo modprobe v4l2loopback devices=2 exclusive_caps=1
 ```
+
+**v412loopback will need to be also need set up to automatically load or modprobe will be necessary every reboot.** [Instructions](https://askubuntu.com/questions/1245212/how-do-i-automatically-run-modprobe-v4l2loopback-on-boot) here.
