@@ -12,7 +12,7 @@ Due to limitations in Windows bluetooth, Vysor needs a USB dongle to control iOS
    * Supports emulating a mouse and keyboard over USB
    * No driver necessary
  * Cons:
-   * More expensive ($10-$20)
+   * More expensive ($10-$25)
    * Some models must be manually flashed.
 
 ### ESP32
