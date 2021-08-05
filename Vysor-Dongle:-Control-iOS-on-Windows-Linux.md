@@ -7,6 +7,7 @@ Due to limitations in Windows bluetooth, Vysor needs a USB dongle to control iOS
    * No driver necessary
  * Cons:
    * More expensive ($10-$20)
+   * Some models must be manually flashed.
 
 ### ESP32
  * Pros
@@ -20,9 +21,17 @@ Due to limitations in Windows bluetooth, Vysor needs a USB dongle to control iOS
 
 These dongles have been tested and confirmed to work with Vysor.
 
-NRF52840 Dongles|Flashed through Vysor|Dongle or Cabled|Price|Store
-----------------|---------------------|----------------|-----|-----
-[MakerDiary](https://www.amazon.com/gp/product/B07MJ12XLG/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B07MJ12XLG&linkId=f605bba54d82f73ebff617d96bfedc3a)|Yes|Dongle|$20|Amazon
-[MakerDiary (with case)](https://www.amazon.com/gp/product/B082K94118/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B082K94118&linkId=ece7341bafe61a07bc1cbf84f170ef81)|Yes|Dongle|$25|Amazon
-[Nordic NRF52840](https://www.nordicsemi.com/Products/Development-hardware/nrf52840-dongle)|No|Dongle|$10+shipping|Direct
+NRF52840 Dongles|Flashed through Vysor|Dongle or Cabled|Price
+----------------|---------------------|----------------|-----
+[MakerDiary](https://www.amazon.com/gp/product/B07MJ12XLG/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B07MJ12XLG&linkId=f605bba54d82f73ebff617d96bfedc3a)|Yes|Dongle|$20
+[MakerDiary (with case)](https://www.amazon.com/gp/product/B082K94118/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B082K94118&linkId=ece7341bafe61a07bc1cbf84f170ef81)|Yes|Dongle|$25
+[Nordic NRF52840](https://www.nordicsemi.com/Products/Development-hardware/nrf52840-dongle)|**NO**|Dongle|$10+shipping
+
+ESP32 Dongles|Flashed Through Vysor|Dongle or Cabled|Price
+----------------|---------------------|----------------|-----
+[ESP32 Dongle](https://www.amazon.com/gp/product/B08ZCYQMBW/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B08ZCYQMBW&linkId=775d6e4c658b0fd229647937a4d0be82)|Yes|Dongle|$13
+[VKLSVAN ESP32](https://www.amazon.com/gp/product/B07T6J3PXZ/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B07T6J3PXZ&linkId=c7ddc18802cc528cfe17d07f554fb411)|Yes|Cabled|$8
+[JZK ESP32](https://www.amazon.com/gp/product/B071JR9WS9/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B071JR9WS9&linkId=9fb64adc456073a65e436a032601e6ac)|Yes|Cabled|$9
+[HILetGo ESP32 pinless](https://www.amazon.com/gp/product/B077KJNVFP/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B077KJNVFP&linkId=4b9fa47d277fd227cb13211025d85384)|Yes|Cabled|$13
+
 
