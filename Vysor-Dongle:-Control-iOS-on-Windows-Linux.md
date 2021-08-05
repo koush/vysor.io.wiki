@@ -1,6 +1,12 @@
 Due to limitations in Windows bluetooth, Vysor needs a USB dongle to control iOS devices. There are two types of dongles that have have different pros and cons:
 
+
+<img src="https://user-images.githubusercontent.com/73924/128390597-70726f10-0db9-4e56-a5aa-0a98382d6331.jpg" width="20%" height="20%" />
+
+<img src="https://user-images.githubusercontent.com/73924/128389781-33d7e729-8ef2-42cd-8e60-be3e7e3aeb32.jpg" width="25%" height="25%" />
+
 ### NRF52840
+
  * Pros
    * Smaller
    * Supports emulating a mouse and keyboard over USB
@@ -10,6 +16,7 @@ Due to limitations in Windows bluetooth, Vysor needs a USB dongle to control iOS
    * Some models must be manually flashed.
 
 ### ESP32
+
  * Pros
    * Cheaper ($7-$10)
    * Easy to flash
