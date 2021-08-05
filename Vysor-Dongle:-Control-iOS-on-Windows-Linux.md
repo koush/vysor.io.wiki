@@ -22,7 +22,7 @@ Due to limitations in Windows bluetooth, Vysor needs an off the shelf USB dongle
    * Easy to flash
  * Cons
    * Does not support emulating a mouse and keyboard over USB
-   * Requires driver installation on Windows
+   * Requires [driver installation on Windows](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
 
 # Recommended Dongles
 
