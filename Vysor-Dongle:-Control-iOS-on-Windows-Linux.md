@@ -1,4 +1,4 @@
-Due to limitations in Windows bluetooth, Vysor needs a USB dongle to control iOS devices. There are two types of dongles that have have different pros and cons. You can learn more below, or if you don't care about the details, pick one of these:
+Due to limitations in Windows bluetooth, Vysor needs an off the shelf USB dongle to control iOS devices. There are two types of dongles that have have different pros and cons. You can learn more below, or if you don't care about the details, pick one of these:
 
 <a href='https://www.amazon.com/gp/product/B07TSJHTSY/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B07TSJHTSY&linkId=4001eb67d05e1962884dfb2a19652e3e'><img src="https://user-images.githubusercontent.com/73924/128390597-70726f10-0db9-4e56-a5aa-0a98382d6331.jpg" width="20%" height="20%" /></a> <a href='https://www.amazon.com/gp/product/B08ZCYQMBW/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B08ZCYQMBW&linkId=775d6e4c658b0fd229647937a4d0be82'><img src="https://user-images.githubusercontent.com/73924/128389781-33d7e729-8ef2-42cd-8e60-be3e7e3aeb32.jpg" width="29%" height="29%" /></a>
 
