@@ -26,7 +26,7 @@ Due to limitations in Windows bluetooth, Vysor needs an off the shelf USB dongle
 
 # Recommended Dongles
 
-These dongles have been tested and confirmed to work with Vysor.
+These dongles have been tested and confirmed to work with Vysor. Some can plug into a standard USB port, while others will require a micro-USB cable.
 
 NRF52840 Dongles|Flashed through Vysor|Dongle or Cabled|Price
 ----------------|---------------------|----------------|-----
