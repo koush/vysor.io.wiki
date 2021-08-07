@@ -43,6 +43,8 @@ ESP32 Dongles|Flashed Through Vysor|Dongle or Cabled|Price
 [JZK ESP32](https://www.amazon.com/gp/product/B071JR9WS9/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B071JR9WS9&linkId=9fb64adc456073a65e436a032601e6ac)|Yes|Cabled|$9
 [HILetGo ESP32 pinless](https://www.amazon.com/gp/product/B077KJNVFP/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B077KJNVFP&linkId=4b9fa47d277fd227cb13211025d85384)|Yes|Cabled|$13
 
+
+
 # ESP32 Flashing Instructions
 
 Flashing of the ESP32 is done within the Vysor desktop app automatically. But, if it fails you can use [esptool](https://github.com/espressif/esptool) to flash it manually.
@@ -55,5 +57,15 @@ Partitions:
 ```sh
 python esptool.py -p (PORT) -b 460800 --before default_reset --after hard_reset --chip esp32  write_flash --flash_mode dio --flash_size detect --flash_freq 40m 0x1000bootloader.bin 0x8000partition-table.bin 0x10000 vysor-dongle-esp32.bin
 ```
+
+
+
 # NRF52840 Flashing Instructions
+
+If you bought the Nordic nRF52840, you must first flash the [UF2 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader).
+
+To boot into the UF2 Bootloader, unplug the dongle, press and hold the dongle button, and insert the dongle into the computer. The LED should be lit. If the dongle has no case, there are two LEDs, one of which is power, and both should be lit. If the LED is not lit, double click the button. This should light the primary LED.
+At this point, a removable storage drive should show up on your computer, For example, MakerDiary dongles will be named MDK_DONGLE.
+
+Copy this [UF2 flash file](https://app.vysor.io/public/native/dongle/nrf52840/zephyr.uf2) onto the storage to flash the dongle. After copying, the dongle will automatically reboot and the drive will disconnect.
 
