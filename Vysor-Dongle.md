@@ -41,4 +41,15 @@ ESP32 Dongles|Flashed Through Vysor|Dongle or Cabled|Price
 [JZK ESP32](https://www.amazon.com/gp/product/B071JR9WS9/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B071JR9WS9&linkId=9fb64adc456073a65e436a032601e6ac)|Yes|Cabled|$9
 [HILetGo ESP32 pinless](https://www.amazon.com/gp/product/B077KJNVFP/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B077KJNVFP&linkId=4b9fa47d277fd227cb13211025d85384)|Yes|Cabled|$13
 
+# ESP32 Flashing Instructions
 
+Flashing of the ESP32 is done within the Vysor desktop app automatically. But, if it fails you can use [esptool](https://github.com/espressif/esptool) to flash it manually.
+
+Partitions:
+ * [bootloader](https://app.vysor.io/public/native/dongle/esp32/bootloader.bin)
+ * [partition_table](https://app.vysor.io/public/native/dongle/esp32/partititon-table.bin)
+ * [vysor-dongle-esp32.bin](https://app.vysor.io/public/native/dongle/esp32/vysor-dongle-esp32.bin)
+
+```sh
+python esptool.py -p (PORT) -b 460800 --before default_reset --after hard_reset --chip esp32  write_flash --flash_mode dio --flash_size detect --flash_freq 40m 0x1000bootloader.bin 0x8000partition-table.bin 0x10000 vysor-dongle-esp32.bin
+```
