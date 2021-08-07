@@ -62,7 +62,7 @@ python esptool.py -p (PORT) -b 460800 --before default_reset --after hard_reset 
 
 # NRF52840 Flashing Instructions
 
-If you bought the Nordic nRF52840, you must first flash the [UF2 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader).
+If you have the Nordic nRF52840, you must first flash the [UF2 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader).
 
 To boot into the UF2 Bootloader, unplug the dongle, press and hold the dongle button, and insert the dongle into the computer. The LED should be lit. If the dongle has no case, there are two LEDs, one of which is power, and both should be lit. If the LED is not lit, double click the button. This should light the primary LED.
 At this point, a removable storage drive should show up on your computer, For example, MakerDiary dongles will be named MDK_DONGLE.
