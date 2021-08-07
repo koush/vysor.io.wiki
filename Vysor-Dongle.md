@@ -14,6 +14,7 @@ Due to limitations in Windows bluetooth, Vysor needs an off the shelf USB dongle
  * Cons:
    * More expensive ($10-$25)
    * Some models must be manually flashed.
+ * [Flashing Instructions](https://github.com/koush/vysor.io/wiki/Vysor-Dongle#nrf52840-flashing-instructions)
 
 ### ESP32
 
@@ -23,7 +24,7 @@ Due to limitations in Windows bluetooth, Vysor needs an off the shelf USB dongle
  * Cons
    * Does not support emulating a mouse and keyboard over USB
    * Requires [driver installation on Windows](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
- * [Flashing Instructions](
+ * [Flashing Instructions](https://github.com/koush/vysor.io/wiki/Vysor-Dongle#esp32-flashing-instructions)
 
 # Recommended Dongles
 
@@ -54,3 +55,5 @@ Partitions:
 ```sh
 python esptool.py -p (PORT) -b 460800 --before default_reset --after hard_reset --chip esp32  write_flash --flash_mode dio --flash_size detect --flash_freq 40m 0x1000bootloader.bin 0x8000partition-table.bin 0x10000 vysor-dongle-esp32.bin
 ```
+# NRF52840 Flashing Instructions
+
