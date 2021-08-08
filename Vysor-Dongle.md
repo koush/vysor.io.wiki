@@ -9,7 +9,6 @@ Due to limitations in Windows bluetooth, Vysor needs an off the shelf USB dongle
 
  * Pros
    * Smaller
-   * Supports emulating a mouse and keyboard over USB
    * No driver necessary
  * Cons:
    * More expensive ($10-$25)
