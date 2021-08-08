@@ -49,7 +49,7 @@ Flashing of the ESP32 is done within the Vysor desktop app automatically. But, i
 
 Partitions:
  * [bootloader](https://app.vysor.io/native/dongle/esp32/bootloader.bin)
- * [partition_table](https://app.vysor.io/native/dongle/esp32/partititon-table.bin)
+ * [partition_table](https://app.vysor.io/native/dongle/esp32/partition-table.bin)
  * [vysor-dongle-esp32.bin](https://app.vysor.io/native/dongle/esp32/vysor-dongle-esp32.bin)
 
 ```sh
