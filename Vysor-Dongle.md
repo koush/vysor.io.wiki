@@ -48,9 +48,9 @@ ESP32 Dongles|Flashed Through Vysor|Dongle or Cabled|Price
 Flashing of the ESP32 is done within the Vysor desktop app automatically. But, if it fails you can use [esptool](https://github.com/espressif/esptool) to flash it manually.
 
 Partitions:
- * [bootloader](https://app.vysor.io/public/native/dongle/esp32/bootloader.bin)
- * [partition_table](https://app.vysor.io/public/native/dongle/esp32/partititon-table.bin)
- * [vysor-dongle-esp32.bin](https://app.vysor.io/public/native/dongle/esp32/vysor-dongle-esp32.bin)
+ * [bootloader](https://app.vysor.io/native/dongle/esp32/bootloader.bin)
+ * [partition_table](https://app.vysor.io/native/dongle/esp32/partititon-table.bin)
+ * [vysor-dongle-esp32.bin](https://app.vysor.io/native/dongle/esp32/vysor-dongle-esp32.bin)
 
 ```sh
 python esptool.py -p (PORT) -b 460800 --before default_reset --after hard_reset --chip esp32  write_flash --flash_mode dio --flash_size detect --flash_freq 40m 0x1000bootloader.bin 0x8000partition-table.bin 0x10000 vysor-dongle-esp32.bin
@@ -69,5 +69,5 @@ If you have the Nordic nRF52840, you must first flash the [UF2 Bootloader](https
 
 At this point, a removable storage drive should show up on your computer, For example, MakerDiary dongles will be named MDK_DONGLE.
 
-Copy this [UF2 flash file](https://app.vysor.io/public/native/dongle/nrf52840/zephyr.uf2) onto the storage to flash the dongle. After copying, the dongle will automatically reboot and the drive will disconnect.
+Copy this [UF2 flash file](https://app.vysor.io/native/dongle/nrf52840/zephyr.uf2) onto the storage to flash the dongle. After copying, the dongle will automatically reboot and the drive will disconnect.
 
