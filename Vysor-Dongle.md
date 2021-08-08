@@ -22,7 +22,6 @@ Due to limitations in Windows bluetooth, Vysor needs an off the shelf USB dongle
    * Cheaper ($7-$10)
    * Easy to flash
  * Cons
-   * Does not support emulating a mouse and keyboard over USB
    * Requires [driver installation on Windows](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
  * [Flashing Instructions](https://github.com/koush/vysor.io/wiki/Vysor-Dongle#esp32-flashing-instructions)
 
