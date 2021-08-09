@@ -56,18 +56,25 @@ Partitions:
 python esptool.py -p (PORT) -b 460800 --before default_reset --after hard_reset --chip esp32  write_flash --flash_mode dio --flash_size detect --flash_freq 40m 0x1000bootloader.bin 0x8000partition-table.bin 0x10000 vysor-dongle-esp32.bin
 ```
 
-
-
 # NRF52840 Flashing Instructions
 
-If you have the Nordic nRF52840, you must first flash the [UF2 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader).
+Please be aware that the MakerDiary and official Nordic dongles have different flashing instructions.
 
-## Starting the UF2 Bootloader
+## MakerDiary Dongle
 
  * Unplug the dongle, press and hold the dongle button, and insert the dongle into the computer. The LED should be lit. If the dongle has no case, there are two LEDs, one of which is power, and both should be lit.
  * If the LED is not lit, double click the button. The primary LED should now be lit, indicated that the device started the Bootloader.
 
 At this point, a removable storage drive should show up on your computer, For example, MakerDiary dongles will be named MDK_DONGLE.
 
-Copy this [UF2 flash file](https://app.vysor.io/native/dongle/nrf52840/zephyr.uf2) onto the storage to flash the dongle. After copying, the dongle will automatically reboot and the drive will disconnect.
+Copy this [UF2 flash file](https://app.vysor.io/native/dongle/nrf52840_mdk_dongle/zephyr.uf2) onto the storage to flash the dongle. After copying, the dongle will automatically reboot and the drive will disconnect.
 
+## Nordic Dongle
+
+<img width="701" alt="image" src="https://user-images.githubusercontent.com/73924/128673284-e286f07a-425b-403d-ba1e-126ba8265263.png">
+
+ * Plug in the device. Press the Reset button to get into the bootloader. The reset button is sideways, next to the regular white switch. See diagram above.
+
+Flash this [hex flash file](https://app.vysor.io/native/dongle/nrf52840dongle_nrf52840/zephyr.hex) using [nRF Connect Programmer](https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-desktop/Download#infotabs).
+
+<img width="972" alt="Screenshot_8_9_21__12_42_AM" src="https://user-images.githubusercontent.com/73924/128673645-aa86ebea-051a-4e3c-b824-fd0fe3b47de7.png" width="30%" height="30%">
