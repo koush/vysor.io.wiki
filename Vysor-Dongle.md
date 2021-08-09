@@ -77,4 +77,4 @@ Copy this [UF2 flash file](https://app.vysor.io/native/dongle/nrf52840_mdk_dongl
 
 Flash this [hex flash file](https://app.vysor.io/native/dongle/nrf52840dongle_nrf52840/zephyr.hex) using [nRF Connect Programmer](https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-desktop/Download#infotabs).
 
-<img width="972" alt="Screenshot_8_9_21__12_42_AM" src="https://user-images.githubusercontent.com/73924/128673645-aa86ebea-051a-4e3c-b824-fd0fe3b47de7.png" width="30%" height="30%">
+<img src="https://user-images.githubusercontent.com/73924/128673645-aa86ebea-051a-4e3c-b824-fd0fe3b47de7.png" width="30%" height="30%">
