@@ -1,6 +1,8 @@
 # Download Vysor on iOS
 
-Vysor for iOS is currently in Beta. You must install TestFlight from the AppStore, and then join the beta to get access to the Vysor for iOS app.
+Vysor on Windows and Linux requires the Vysor for iOS companion app (Mac does not).
+
+Currently Vysor for iOS is in Beta. You must install TestFlight from the AppStore, and then join the beta to get access to the Vysor for iOS app.
 
 ## Install TestFlight
 
