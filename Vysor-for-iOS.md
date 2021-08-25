@@ -2,8 +2,15 @@
 
 Vysor for iOS is currently in Beta. You must install TestFlight from the AppStore, and then join the beta to get access to the Vysor for iOS app.
 
-Install TestFlight:
+## Install TestFlight
+
 https://apps.apple.com/us/app/testflight/id899247664
+
+## Join Vysor Beta
 
 After TestFlight is installed, click this link on iOS to join the Vysor Beta:
 https://testflight.apple.com/join/kG9lC5kf
+
+## Start Vysor on iOS
+
+![IMG_5308](https://user-images.githubusercontent.com/73924/130866910-ba604bab-647e-4e45-9e66-4cdeb9c78b39.PNG)
