@@ -28,7 +28,7 @@ There are two types of dongles with different pros and cons. You can learn more 
 
 # Recommended Dongles
 
-These dongles have been tested and confirmed to work with Vysor. Some can plug into a standard USB port, while others will require a micro-USB cable.
+These dongles have been tested and confirmed to work with Vysor. Some can plug into a standard USB port, while others will require a micro-USB cable. (Verify the linked model on Amazon, as the actual products in the links may change or become unavailable)
 
 NRF52840 Dongles|Flashed through Vysor|Dongle or Cabled|Price
 ----------------|---------------------|----------------|-----
