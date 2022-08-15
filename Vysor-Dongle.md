@@ -1,5 +1,8 @@
+# Mac
 If you have a Mac (Mac Monterey and above) you will need a dongle.
 
+
+# Windows
 Due to limitations in Windows bluetooth, Vysor needs an off the shelf USB dongle to control iOS devices. The Vysor Dongle can also be used on Mac and Linux for improved bluetooth performance, but it is not required.
 
 There are two types of dongles with different pros and cons. You can learn more below, or if you don't care about the details, pick one of these:
