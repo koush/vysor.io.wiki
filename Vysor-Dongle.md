@@ -38,8 +38,6 @@ These dongles have been tested and confirmed to work with Vysor. Some can plug i
 
 NRF52840 Dongles|Flashed through Vysor|Dongle or Cabled|Price
 ----------------|---------------------|----------------|-----
-[MakerDiary (with case)](https://www.amazon.com/gp/product/B07TSJHTSY/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B07TSJHTSY&linkId=4001eb67d05e1962884dfb2a19652e3e)|Yes|Dongle|$25
-[MakerDiary](https://www.amazon.com/gp/product/B07MJ12XLG/ref=as_li_tl?ie=UTF8&tag=vysor-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B07MJ12XLG&linkId=f605bba54d82f73ebff617d96bfedc3a)|Yes|Dongle|$20
 [Nordic NRF52840](https://www.nordicsemi.com/Products/Development-hardware/nrf52840-dongle)|**NO**|Dongle|$10+shipping
 
 ESP32 Dongles|Flashed Through Vysor|Dongle or Cabled|Price
